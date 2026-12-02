@@ -4,6 +4,7 @@ with open('记账.csv', 'r', encoding='utf-8') as f:
     reader = csv.DictReader(f)
     valid = []  # 合法记录
     bad_count = 0  # 脏数据计数
+    print(type(reader))
 
     for row in reader:
         s = row['金额'].strip()
@@ -17,6 +18,7 @@ with open('记账.csv', 'r', encoding='utf-8') as f:
             continue
         row['金额'] = amount
         valid.append(row)
+        print(valid)
 
     # 分类占比：按分类累加
     jiaotong_cost = 0
