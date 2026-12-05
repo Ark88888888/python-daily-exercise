@@ -1,4 +1,3 @@
-# utils.py
 def parse_amount(s):
     """金额字符串转 float；空值或非数字返回 None"""
     s = s.strip()

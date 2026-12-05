@@ -20,7 +20,7 @@ def try_open(filename):
 
 
 
-def printtxt(a,b1,b2,b3,b4,top,bad_count):
+def printtxt(a:float,b1,b2,b3,b4,top,bad_count):
     with open('result.txt', 'w', encoding='utf-8') as f:
         f.write(f"""
 月度总支出:{a}
