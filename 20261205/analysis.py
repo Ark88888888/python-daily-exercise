@@ -19,7 +19,7 @@ def top_n(records: list[BillRecord], n: int = 3) -> list[BillRecord]:
     """按金额降序取前 n 条，用 sorted + lambda"""
     return sorted(records, key=lambda r: r.amount, reverse=True)[:n]
 
-
+#测试
 if __name__ == '__main__':
     valid, invalid = parse_bills('记账.csv')
     print('总支出:', total_amount(valid))

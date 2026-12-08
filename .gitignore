@@ -15,8 +15,6 @@ venv/
 .DS_Store
 Thumbs.db
 
-.idea/
-.venv/
 *.log
 .env
 
